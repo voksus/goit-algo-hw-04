@@ -1,3 +1,9 @@
+# Ігнорувати все в папці tests/, яка містить тестові файли і папки
+tests/*
+
+# Але не ігнорувати сам файл тестування "task1_test.py"
+!tests/task1_test.py
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
